@@ -1,0 +1,4 @@
+# requirements.txt
+kafka-python==2.0.2
+redis==5.0.1
+pyspark==3.5.0
